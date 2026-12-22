@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qingcha1/globaldev-mcp",
+  "title": "GlobalDev New Site Radar",
+  "description": "Search newly launched websites on fresh domains, plus niche trends and weekly launch reports. Free, read-only.",
+  "version": "1.0.0",
+  "websiteUrl": "https://globaldev.store/mcp-server",
+  "repository": {
+    "url": "https://github.com/qingcha1/globaldev-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://globaldev.store/mcp"
+    }
+  ]
+}
