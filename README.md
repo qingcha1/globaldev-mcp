@@ -3,6 +3,11 @@
 [![MCP](https://img.shields.io/badge/MCP-streamable--http-blue)](https://globaldev.store/mcp-server)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+[
+MCPMAILS.COM
+Listed on MCPMails
+](https://mcpmails.com/directory/globaldev)
+
 A free, read-only remote MCP server that lets AI assistants search **newly launched websites** on freshly registered domains (SaaS, AI tools, shops, startups), see which niches are rising, and read weekly launch reports. Data comes from [GlobalDev](https://globaldev.store), updated daily.
 
 中文简介：GlobalDev 新站雷达的远程 MCP 服务。免费、只读、无需注册，可让 AI 助手查询每天新上线的网站、热门领域和每周报告。说明页：<https://globaldev.store/mcp-server>
