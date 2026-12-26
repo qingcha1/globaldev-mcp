@@ -1,12 +1,12 @@
 # GlobalDev MCP Server
 
-[![MCP](https://img.shields.io/badge/MCP-streamable--http-blue)](https://globaldev.store/mcp-server)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-
 [
 MCPMAILS.COM
 Listed on MCPMails
 ](https://mcpmails.com/directory/globaldev)
+
+[![MCP](https://img.shields.io/badge/MCP-streamable--http-blue)](https://globaldev.store/mcp-server)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A free, read-only remote MCP server that lets AI assistants search **newly launched websites** on freshly registered domains (SaaS, AI tools, shops, startups), see which niches are rising, and read weekly launch reports. Data comes from [GlobalDev](https://globaldev.store), updated daily.
 
