@@ -1,9 +1,6 @@
 # GlobalDev MCP Server
 
-[
-MCPMAILS.COM
-Listed on MCPMails
-](https://mcpmails.com/directory/globaldev)
+[![Listed on MCPMails](https://mcpmails.com/directory/badge/globaldev.svg)](https://mcpmails.com/directory/globaldev)
 
 [![MCP](https://img.shields.io/badge/MCP-streamable--http-blue)](https://globaldev.store/mcp-server)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
